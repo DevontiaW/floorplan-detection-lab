@@ -1,0 +1,17 @@
+# CubiCasa5k dataset configuration for YOLOv8
+# Reference: Kalervo et al., "CubiCasa5K: A Dataset and an Improved
+# Multi-task Model for Floorplan Image Analysis" (2019)
+
+path: ../data/cubicasa5k
+train: images/train
+val: images/val
+test: images/test
+
+# Class names derived from CubiCasa5k SVG annotation categories
+nc: 5
+names:
+  0: wall
+  1: door
+  2: window
+  3: room
+  4: stair
